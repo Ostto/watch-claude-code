@@ -1,4 +1,4 @@
-# 👀 Watch Claude Code
+# 👀 OpenClaw, Babysit my Claude Code
 
 An [OpenClaw](https://openclaw.ai) skill that monitors Claude Code sessions running in the Claude Desktop app — auto-approves permission prompts, dismisses dialogs, kicks idle sessions, feeds tasks from a plan, and reports status via Telegram.
 
